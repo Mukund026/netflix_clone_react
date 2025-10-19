@@ -1,0 +1,201 @@
+.login {
+  font-family: "Arial", sans-serif;
+  font-weight: bold;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("/background_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.logo {
+  height: 50px;
+  padding: 0;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+.login-form {
+  border-radius: 10px;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.671);
+  height: auto;
+  width: 25vw;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+form {
+  display: grid;
+  width: 100%;
+}
+label {
+  color: white;
+  font-size: 14px;
+  margin-bottom: 5px;
+  margin-top: 10px;
+}
+input {
+  /* min-width: 7vw; */
+  font-weight: bold;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #333;
+  color: white;
+}
+input:focus {
+  outline: none;
+  border: 2px solid red;
+}
+button {
+  margin: 20px 0 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: darkred;
+}
+.form-help {
+  width: 100%;
+  font-size: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+.remember {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+}
+#remember-me {
+  margin-right: 0;
+  cursor: pointer;
+}
+p {
+  text-decoration: underline;
+  color: white;
+  cursor: pointer;
+  margin: 0;
+}
+#need_help:hover {
+  text-decoration: none;
+  color: blue;
+}
+.form-switch p {
+  margin-top: 10px;
+  color: gray;
+  text-decoration: none;
+  font-size: 10px;
+}
+.form-switch span {
+  color: white;
+  font-weight: bold;
+  margin: 5px;
+}
+.form-switch span:hover {
+  color: rgb(224, 137, 137);
+  cursor: pointer;
+}
+.loading-screen {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+}
+.loading-screen img {
+  width: 100;
+}
+/* Default styles (for desktops & large screens) */
+.login {
+  font-family: "Arial", sans-serif;
+  font-weight: bold;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("/background_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  padding: 0; /* desktop usually doesn't need extra padding */
+}
+
+.login-form {
+  border-radius: 10px;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.671);
+  height: auto;
+  width: 25vw; /* desktop */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  min-height: 400px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.loading-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* Tablet (portrait & landscape) */
+@media (max-width: 1024px) {
+  .login-form {
+    width: 40vw;
+  }
+}
+
+/* Large phones & small tablets */
+@media (max-width: 768px) {
+  .login {
+    padding: 20px 5%;
+  }
+  .login-form {
+    width: 60vw;
+    min-height: 380px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .login {
+    padding: 15px 5%;
+  }
+  .login-form {
+    width: 90vw;
+    padding: 15px;
+    min-height: 360px;
+  }
+}

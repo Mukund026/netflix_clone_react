@@ -1,0 +1,56 @@
+.movies-page {
+  padding: 40px;
+  background: #141414; /* Netflix dark */
+  min-height: 100vh;
+  color: white;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.movie-card {
+  width: 100%;
+  height: 100%;
+  margin: 2px;
+  background: #1f1f1f;
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(62, 61, 61, 0.6);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  display: block;
+}
+
+.movie-info {
+  padding: 10px;
+}
+
+.movie-info h3 {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.movie-info p {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin: 5px 0 0;
+}
